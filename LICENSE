@@ -1,0 +1,40 @@
+OIOXO Studio — Proprietary Software License & End-User License Agreement (EULA)
+Copyright (c) 2026 Arad Soft. All Rights Reserved.
+
+1. OWNERSHIP & COPYRIGHT
+OIOXO Studio, its source code, compiled binaries, user interface, artwork,
+branding, documentation, and cloud services ("Software") are the exclusive
+proprietary property of Arad Soft ("Licensor") and are protected by copyright,
+trademark, and intellectual property laws worldwide.
+
+2. LICENSE GRANT
+Subject to your compliance with this Agreement, Arad Soft grants you a limited,
+non-exclusive, non-transferable, revocable license to download, install, and
+use the Software on devices you own or control for personal or commercial
+software development.
+
+3. RESTRICTIONS
+Except as expressly permitted by applicable law or prior written consent from
+Arad Soft, you may NOT:
+  (a) copy, reproduce, redistribute, publish, sell, sublicense, or resell the
+      Software or any part of it;
+  (b) reverse engineer, decompile, disassemble, or attempt to derive the source
+      code of any compiled binaries, bytecode, or protected modules;
+  (c) modify, adapt, translate, or create derivative works based on the Software;
+  (d) remove, alter, or obscure any copyright, trademark, or proprietary notices;
+  (e) bypass, disable, or tamper with license, integrity, quota, or security
+      mechanisms.
+
+4. THIRD-PARTY OPEN-SOURCE COMPONENTS
+The Software may include or interoperate with third-party open-source software
+(such as whisper.cpp, llama.cpp, CodeMirror, xterm.js, and Python), each of
+which remains governed by its own open-source license.
+
+5. DISCLAIMER & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL ARAD SOFT BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE SOFTWARE.
+
+6. CONTACT
+For enterprise licensing, permissions, or copyright inquiries:
+https://oioxo.com  |  support@oioxo.com

@@ -36,11 +36,13 @@ Follow your work from anywhere with Phone Mirror (Android app, or Safari on iPho
 
 | Platform | Status | |
 |---|---|---|
-| Windows 10 and 11 (64-bit) | Supported | [Installer or portable .zip](https://oioxo.com/download/) |
-| macOS | Preview (needs Python 3.9+) | [Download](https://oioxo.com/download/) |
-| Linux | Preview (needs Python 3.9+) | [Download](https://oioxo.com/download/) |
+| Windows 10 and 11 (64-bit) | Supported | [Installer](https://oioxo.com/download/) |
+| macOS 12 or later | Preview, tested on an Intel Mac | [Download](https://oioxo.com/download/) |
+| Linux (Ubuntu 24.04 or newer, 64-bit) | Preview | [Download](https://oioxo.com/download/) |
 | Android | Phone Mirror app | [Download](https://oioxo.com/download/) |
 | VS Code and Cursor | Bridge extension | [Download](https://oioxo.com/download/) |
+
+Nothing else to install. See [what's new](https://oioxo.com/docs/whats-new/).
 
 Every release, with SHA-256 checksums, is on the [Releases](https://github.com/aradsoftca/OIOXO/releases) page.
 
